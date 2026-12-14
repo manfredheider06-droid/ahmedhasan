@@ -3,21 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>Ahmed Hasan — Softwareentwicklung, Infrastruktur, Sicherheit</title>
-    <meta name="description" content="Ahmed Hasan, Softwareentwickler aus Gummersbach. Webanwendungen in C#, JavaScript und Python, sichere Server-Infrastruktur und Systemintegration. Vom ersten Interface bis zum stabilen Server.">
+    <title>Ahmed Hasan – Websites, Server und Sicherheit aus Gummersbach</title>
+    <meta name="description" content="Ich bin Ahmed Hasan, Entwickler aus Gummersbach. Ich baue Websites und Web-Apps, richte sichere Server ein und prüfe Seiten auf Sicherheitslücken. Alles aus einer Hand.">
     <meta name="author" content="Ahmed Hasan">
     <meta name="theme-color" content="#ECE9E2">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="de_DE">
-    <meta property="og:title" content="Ahmed Hasan — Softwareentwicklung, Infrastruktur, Sicherheit">
-    <meta property="og:description" content="Ich mache aus Ideen Systeme. Webentwicklung, sicheres Hosting und Systemintegration aus Gummersbach.">
+    <meta property="og:title" content="Ahmed Hasan – Websites, Server und Sicherheit">
+    <meta property="og:description" content="Ich mache aus Ideen Systeme. Websites, Server und Netzwerke, die einfach laufen.">
     <meta property="og:image" content="assets/img/og-image.jpg">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
     <link rel="icon" type="image/png" href="assets/img/favicon.png">
     <link rel="apple-touch-icon" href="assets/img/favicon.png">
     <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/home.css">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -26,7 +27,7 @@
         "jobTitle": "Softwareentwickler",
         "email": "mailto:ahmedhasan@mail.de",
         "address": { "@type": "PostalAddress", "addressLocality": "Gummersbach", "addressCountry": "DE" },
-        "knowsAbout": ["C#", "JavaScript", "Python", "SQL", "Webentwicklung", "Server-Hosting", "IT-Sicherheit", "Systemintegration"]
+        "knowsAbout": ["C#", "JavaScript", "Python", "SQL", "Webentwicklung", "Server-Hosting", "IT-Sicherheit", "Kassensysteme"]
     }
     </script>
 </head>
@@ -34,226 +35,252 @@
     <a class="skip-link" href="#main">Zum Inhalt springen</a>
     <div class="progress" aria-hidden="true"><span></span></div>
 
-    <!-- Kopfzeile -->
+    <!-- Logos: Simple Icons (CC0). SQL-Symbol und Stern: eigene Zeichnung -->
+    <svg class="sprite" aria-hidden="true" focusable="false">
+        <symbol id="si-dotnet" viewBox="0 0 24 24"><path d="M24 8.77h-2.468v7.565h-1.425V8.77h-2.462V7.53H24zm-6.852 7.565h-4.821V7.53h4.63v1.24h-3.205v2.494h2.953v1.234h-2.953v2.604h3.396zm-6.708 0H8.882L4.78 9.863a2.896 2.896 0 0 1-.258-.51h-.036c.032.189.048.592.048 1.21v5.772H3.157V7.53h1.659l3.965 6.32c.167.261.275.442.323.54h.024c-.04-.233-.06-.629-.06-1.185V7.529h1.372zm-8.703-.693a.868.829 0 0 1-.869.829.868.829 0 0 1-.868-.83.868.829 0 0 1 .868-.828.868.829 0 0 1 .869.829Z"/></symbol>
+        <symbol id="si-javascript" viewBox="0 0 24 24"><path d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"/></symbol>
+        <symbol id="si-python" viewBox="0 0 24 24"><path d="M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903-.526 2.181-.549 3.542 0 5.82.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095 0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095m9.656 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088"/></symbol>
+        <symbol id="si-html5" viewBox="0 0 24 24"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"/></symbol>
+        <symbol id="si-css" viewBox="0 0 24 24"><path d="M0 0v20.16A3.84 3.84 0 0 0 3.84 24h16.32A3.84 3.84 0 0 0 24 20.16V3.84A3.84 3.84 0 0 0 20.16 0Zm14.256 13.08c1.56 0 2.28 1.08 2.304 2.64h-1.608c.024-.288-.048-.6-.144-.84-.096-.192-.288-.264-.552-.264-.456 0-.696.264-.696.84-.024.576.288.888.768 1.08.72.288 1.608.744 1.92 1.296q.432.648.432 1.656c0 1.608-.912 2.592-2.496 2.592-1.656 0-2.4-1.032-2.424-2.688h1.68c0 .792.264 1.176.792 1.176.264 0 .456-.072.552-.24.192-.312.24-1.176-.048-1.512-.312-.408-.912-.6-1.32-.816q-.828-.396-1.224-.936c-.24-.36-.36-.888-.36-1.536 0-1.44.936-2.472 2.424-2.448m5.4 0c1.584 0 2.304 1.08 2.328 2.64h-1.608c0-.288-.048-.6-.168-.84-.096-.192-.264-.264-.528-.264-.48 0-.72.264-.72.84s.288.888.792 1.08c.696.288 1.608.744 1.92 1.296.264.432.408.984.408 1.656.024 1.608-.888 2.592-2.472 2.592-1.68 0-2.424-1.056-2.448-2.688h1.68c0 .744.264 1.176.792 1.176.264 0 .456-.072.552-.24.216-.312.264-1.176-.048-1.512-.288-.408-.888-.6-1.32-.816-.552-.264-.96-.576-1.2-.936s-.36-.888-.36-1.536c-.024-1.44.912-2.472 2.4-2.448m-11.031.018c.711-.006 1.419.198 1.839.63.432.432.672 1.128.648 1.992H9.336c.024-.456-.096-.792-.432-.96-.312-.144-.768-.048-.888.24-.12.264-.192.576-.168.864v3.504c0 .744.264 1.128.768 1.128a.65.65 0 0 0 .552-.264c.168-.24.192-.552.168-.84h1.776c.096 1.632-.984 2.712-2.568 2.688-1.536 0-2.496-.864-2.472-2.472v-4.032c0-.816.24-1.44.696-1.848.432-.408 1.146-.624 1.857-.63"/></symbol>
+        <symbol id="si-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+        <symbol id="si-cloudflare" viewBox="0 0 24 24"><path d="M16.5088 16.8447c.1475-.5068.0908-.9707-.1553-1.3154-.2246-.3164-.6045-.499-1.0615-.5205l-8.6592-.1123a.1559.1559 0 0 1-.1333-.0713c-.0283-.042-.0351-.0986-.021-.1553.0278-.084.1123-.1484.2036-.1562l8.7359-.1123c1.0351-.0489 2.1601-.8868 2.5537-1.9136l.499-1.3013c.0215-.0561.0293-.1128.0147-.168-.5625-2.5463-2.835-4.4453-5.5499-4.4453-2.5039 0-4.6284 1.6177-5.3876 3.8614-.4927-.3658-1.1187-.5625-1.794-.499-1.2026.119-2.1665 1.083-2.2861 2.2856-.0283.31-.0069.6128.0635.894C1.5683 13.171 0 14.7754 0 16.752c0 .1748.0142.3515.0352.5273.0141.083.0844.1475.1689.1475h15.9814c.0909 0 .1758-.0645.2032-.1553l.12-.4268zm2.7568-5.5634c-.0771 0-.1611 0-.2383.0112-.0566 0-.1054.0415-.127.0976l-.3378 1.1744c-.1475.5068-.0918.9707.1543 1.3164.2256.3164.6055.498 1.0625.5195l1.8437.1133c.0557 0 .1055.0263.1329.0703.0283.043.0351.1074.0214.1562-.0283.084-.1132.1485-.204.1553l-1.921.1123c-1.041.0488-2.1582.8867-2.5527 1.914l-.1406.3585c-.0283.0713.0215.1416.0986.1416h6.5977c.0771 0 .1474-.0489.169-.126.1122-.4082.1757-.837.1757-1.2803 0-2.6025-2.125-4.727-4.7344-4.727"/></symbol>
+        <symbol id="si-sql" viewBox="0 0 24 24"><path d="M12 1.5c-4.7 0-8.5 1.6-8.5 3.6v13.8c0 2 3.8 3.6 8.5 3.6s8.5-1.6 8.5-3.6V5.1c0-2-3.8-3.6-8.5-3.6Zm0 2c3.9 0 6.5 1.2 6.5 1.6S15.9 6.7 12 6.7 5.5 5.5 5.5 5.1 8.1 3.5 12 3.5Zm6.5 15.4c0 .4-2.6 1.6-6.5 1.6s-6.5-1.2-6.5-1.6v-3.1c1.5.9 3.9 1.4 6.5 1.4s5-.5 6.5-1.4Zm0-5.8c0 .4-2.6 1.6-6.5 1.6s-6.5-1.2-6.5-1.6V10c1.5.9 3.9 1.4 6.5 1.4s5-.5 6.5-1.4Zm0-5.8c0 .4-2.6 1.6-6.5 1.6S5.5 7.7 5.5 7.3V7.4c1.5.9 3.9 1.3 6.5 1.3s5-.4 6.5-1.3Z"/></symbol>
+        <symbol id="star" viewBox="0 0 24 24"><path d="M10.5 0h3v8.38l5.93-5.93 2.12 2.12-5.93 5.93H24v3h-8.38l5.93 5.93-2.12 2.12-5.93-5.93V24h-3v-8.38l-5.93 5.93-2.12-2.12 5.93-5.93H0v-3h8.38L2.45 4.57l2.12-2.12 5.93 5.93z"/></symbol>
+    </svg>
+
     <header class="topbar">
-        <a href="#top" class="topbar-name" aria-label="Ahmed Hasan – nach oben">Ahmed Hasan<sup>®</sup></a>
-        <p class="topbar-clock" aria-label="Ortszeit Gummersbach"><span class="dot"></span>Gummersbach <time id="clock">--:--:--</time></p>
+        <a href="#top" class="topbar-name">Ahmed Hasan</a>
+        <p class="topbar-clock"><span class="visually-hidden">Ortszeit in </span>Gummersbach <time data-clock>--:--</time></p>
         <nav class="topbar-nav" aria-label="Schnellnavigation">
             <a href="#leistungen">Leistungen</a>
-            <a href="#praxis">Praxis</a>
+            <a href="#erfahrung">Erfahrung</a>
             <a href="#kontakt">Kontakt</a>
         </nav>
-        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span class="menu-btn-label">Menü</span><span class="menu-btn-icon" aria-hidden="true"></span></button>
+        <div class="topbar-actions">
+            <button class="palette-btn" type="button" data-palette-open aria-haspopup="dialog">Suche <kbd data-kbd>Strg K</kbd></button>
+            <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span class="menu-btn-label">Menü</span><span class="menu-btn-icon" aria-hidden="true"></span></button>
+        </div>
     </header>
 
-    <!-- Vollbild-Menü -->
     <div class="menu" id="menu" hidden>
         <nav aria-label="Hauptmenü">
-            <ol>
-                <li><a href="#manifest"><span>01</span>Haltung</a></li>
-                <li><a href="#leistungen"><span>02</span>Leistungen</a></li>
-                <li><a href="#praxis"><span>03</span>Praxis</a></li>
-                <li><a href="#stationen"><span>04</span>Stationen</a></li>
-                <li><a href="#kontakt"><span>05</span>Kontakt</a></li>
-            </ol>
+            <ul>
+                <li><a href="#ueber-mich">Über mich</a></li>
+                <li><a href="#leistungen">Leistungen</a></li>
+                <li><a href="#erfahrung">Erfahrung</a></li>
+                <li><a href="#ablauf">Ablauf</a></li>
+                <li><a href="#kontakt">Kontakt</a></li>
+            </ul>
         </nav>
         <div class="menu-foot">
             <a href="mailto:ahmedhasan@mail.de">ahmedhasan@mail.de</a>
-            <span>51°02′ N · 7°34′ O</span>
+            <span>Gummersbach, 51°02′ N 7°34′ O</span>
         </div>
     </div>
 
     <main id="main">
 
-        <!-- 00 — Einstieg -->
-        <section class="hero" id="top">
+        <section class="hero" id="top" data-theme="light">
             <div class="hero-meta">
-                <span>[ Portfolio · Ausgabe 2026 ]</span>
-                <span>Softwareentwicklung<br>Infrastruktur<br>Sicherheit</span>
-                <span class="hide-sm">C# · JavaScript · Python · SQL</span>
+                <span>Portfolio 2026</span>
+                <span>Software, Server<br>und Sicherheit</span>
+                <span class="hide-sm">C#, JavaScript,<br>Python und SQL</span>
                 <span class="align-r">51°02′ N<br>7°34′ O</span>
             </div>
 
             <h1 class="hero-title" aria-label="Ahmed Hasan">
-                <span class="hero-line" data-line="1"><span class="stretch">Ahmed</span></span>
-                <span class="hero-line" data-line="2"><span class="stretch">Hasan</span></span>
+                <span class="hero-line" data-line="1" aria-hidden="true"><span class="stretch">Ahmed</span></span>
+                <span class="hero-line" data-line="2" aria-hidden="true"><span class="stretch">Hasan</span></span>
             </h1>
 
             <figure class="hero-portrait" data-reveal-photo>
-                <img class="dither" src="assets/img/portrait-dither.png" alt="Porträt von Ahmed Hasan im Rasterdruck" width="680" height="892">
+                <img class="dither" src="assets/img/portrait-dither.png" alt="Porträt von Ahmed Hasan" width="680" height="892" fetchpriority="high">
                 <picture class="photo" aria-hidden="true">
                     <source srcset="assets/img/portrait-color.webp" type="image/webp">
                     <img src="assets/img/portrait-color.jpg" alt="" width="680" height="893">
                 </picture>
-                <figcaption><span>Abb. 01</span><span class="hint-fine">Bild berühren</span></figcaption>
+                <figcaption><span class="cap-fine">Maus drüber für Farbe</span><span class="cap-touch">Tippen für Farbe</span></figcaption>
             </figure>
 
             <div class="hero-foot">
-                <p class="hero-intro">Ich mache aus Ideen <mark>Systeme</mark>: Webanwendungen, Server und Netzwerke, die im Alltag einfach funktionieren.</p>
-                <a href="#manifest" class="scroll-hint"><span class="scroll-hint-line" aria-hidden="true"></span>Weiter scrollen</a>
+                <p class="hero-intro">Ich mache aus Ideen Systeme. Websites, Server und Netzwerke, die einfach laufen.</p>
+                <a href="#kontakt" class="btn">Projekt anfragen</a>
             </div>
         </section>
 
-        <!-- 01 — Manifest -->
-        <section class="manifest" id="manifest">
-            <p class="label"><span>01</span> Haltung</p>
-            <p class="manifest-text" data-words>Ich bin Entwickler und IT-Allrounder. Ich denke Projekte vom ersten Pixel bis zum letzten Server-Port. Code, der sauber ist. Hosting, das sicher ist. Und ein Ansprechpartner, der beides versteht.</p>
-            <div class="manifest-grid">
-                <div><span class="label-sm">Früher</span><p>Leitung der Agentur <strong>Vopelo</strong>: Projektmanagement und direkte Kundenbetreuung.</p></div>
-                <div><span class="label-sm">Heute</span><p>Fullstack-Entwicklung in C#, JavaScript und Python, relationale SQL-Datenbanken, Server-Infrastruktur.</p></div>
-                <div><span class="label-sm">Nebenbei</span><p>Freiwillige Sicherheitsanalysen, um Schwachstellen in bestehenden Websites zu finden und zu beheben.</p></div>
+        <section class="about" id="ueber-mich" data-theme="light" aria-labelledby="about-title">
+            <h2 class="visually-hidden" id="about-title">Über mich</h2>
+            <p class="about-text" data-words>Hi, ich bin Ahmed. Ich baue Websites und die Technik dahinter, vom ersten Pixel bis zum Server. Und ich suche Sicherheitslücken, bevor es andere tun.</p>
+
+            <div class="tools">
+                <h3 class="tools-title">Damit arbeite ich</h3>
+                <ul class="tools-list">
+                    <li><svg aria-hidden="true"><use href="#si-dotnet"/></svg>C# und .NET</li>
+                    <li><svg aria-hidden="true"><use href="#si-javascript"/></svg>JavaScript</li>
+                    <li><svg aria-hidden="true"><use href="#si-python"/></svg>Python</li>
+                    <li><svg aria-hidden="true"><use href="#si-sql"/></svg>SQL</li>
+                    <li><svg aria-hidden="true"><use href="#si-html5"/></svg>HTML</li>
+                    <li><svg aria-hidden="true"><use href="#si-css"/></svg>CSS</li>
+                    <li><svg aria-hidden="true"><use href="#si-github"/></svg>GitHub</li>
+                    <li><svg aria-hidden="true"><use href="#si-cloudflare"/></svg>Cloudflare</li>
+                </ul>
             </div>
         </section>
 
-        <!-- 02 — Leistungen (horizontal) -->
-        <section class="services" id="leistungen">
+        <section class="services" id="leistungen" data-theme="dark" aria-labelledby="services-title">
             <div class="services-head">
-                <p class="label"><span>02</span> Leistungen</p>
-                <h2 class="section-title">Vier Disziplinen.<br>Ein Ansprechpartner.</h2>
+                <h2 class="section-title" id="services-title">Was ich für<br>dich mache.</h2>
+                <p class="services-sub">Vier Sachen, ein Ansprechpartner. Du musst nicht drei Leute koordinieren.</p>
             </div>
             <div class="services-pin">
                 <div class="services-track">
                     <article class="service">
-                        <header><span class="service-no">01</span><span class="label-sm">Frontend · Backend</span></header>
-                        <svg class="service-art" viewBox="0 0 400 260" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5"><path d="M110 60 50 130l60 70M290 60l60 70-60 70M230 40l-60 180"/><path class="draw" d="M20 240h360" stroke-dasharray="4 6"/><circle cx="200" cy="130" r="118" stroke-dasharray="2 8"/></g></svg>
-                        <h3>Fullstack-Entwicklung</h3>
-                        <p>Robuste Backends und Frontends, die sich gut anfühlen. Von der Datenbank bis zur Ladezeit.</p>
-                        <ul class="tags"><li>C#</li><li>JavaScript</li><li>Python</li><li>HTML/CSS</li></ul>
+                        <svg class="service-art" viewBox="0 0 400 260" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5"><path d="M110 60 50 130l60 70M290 60l60 70-60 70M230 40l-60 180"/><path d="M20 240h360" stroke-dasharray="4 6"/><circle cx="200" cy="130" r="118" stroke-dasharray="2 8"/></g></svg>
+                        <h3>Websites &amp; Web-Apps</h3>
+                        <p>Vorne schön, hinten robust. Von der Datenbank bis zur Ladezeit.</p>
+                        <ul class="tags"><li>C#</li><li>JavaScript</li><li>Python</li></ul>
                     </article>
                     <article class="service">
-                        <header><span class="service-no">02</span><span class="label-sm">Daten</span></header>
                         <svg class="service-art" viewBox="0 0 400 260" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="200" cy="50" rx="110" ry="26"/><path d="M90 50v50c0 14 49 26 110 26s110-12 110-26V50M90 100v50c0 14 49 26 110 26s110-12 110-26v-50M90 150v50c0 14 49 26 110 26s110-12 110-26v-50"/><path d="M330 75h50M330 125h50M330 175h50" stroke-dasharray="3 5"/><circle cx="380" cy="75" r="4" fill="currentColor"/><circle cx="380" cy="125" r="4" fill="currentColor"/><circle cx="380" cy="175" r="4" fill="currentColor"/></g></svg>
-                        <h3>SQL &amp; Datenbanken</h3>
-                        <p>Strukturierte Daten, effiziente Abfragen und Systeme, die mit dem Projekt mitwachsen.</p>
-                        <ul class="tags"><li>SQL</li><li>Datenmodelle</li><li>Abfragen</li></ul>
+                        <h3>Datenbanken</h3>
+                        <p>Saubere Strukturen und schnelle Abfragen, die mit deinem Projekt mitwachsen.</p>
+                        <ul class="tags"><li>SQL</li><li>Datenmodelle</li></ul>
                     </article>
                     <article class="service">
-                        <header><span class="service-no">03</span><span class="label-sm">Infrastruktur</span></header>
                         <svg class="service-art" viewBox="0 0 400 260" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5"><rect x="110" y="20" width="180" height="220"/><path d="M110 75h180M110 130h180M110 185h180"/><path d="M130 47h70M130 102h70M130 157h70M130 212h70" stroke-width="3"/><circle cx="265" cy="47" r="5" fill="currentColor"/><circle cx="265" cy="102" r="5"/><circle cx="265" cy="157" r="5" fill="currentColor"/><circle cx="265" cy="212" r="5"/><path d="M20 130h90M290 130h90M20 130V60M380 130v70" stroke-dasharray="4 6"/></g></svg>
                         <h3>Server &amp; Hosting</h3>
-                        <p>Viele haben eine gute Website, aber ein unsicheres Hosting. Ich baue Server auf, konfiguriere Betriebssysteme richtig und schütze Daten.</p>
+                        <p>Eine gute Website braucht einen sicheren Server. Ich richte ihn richtig ein.</p>
                         <ul class="tags"><li>Server</li><li>Betriebssysteme</li><li>Netzwerke</li></ul>
                     </article>
                     <article class="service">
-                        <header><span class="service-no">04</span><span class="label-sm">Sicherheit</span></header>
                         <svg class="service-art" viewBox="0 0 400 260" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="200" cy="130" r="110"/><circle cx="200" cy="130" r="75" stroke-dasharray="3 6"/><circle cx="200" cy="130" r="40"/><path d="M200 10v240M80 130h240"/><path class="sweep" d="M200 130 278 52"/><circle cx="252" cy="92" r="6" fill="currentColor"/><circle cx="150" cy="178" r="4" fill="currentColor"/></g></svg>
-                        <h3>QA &amp; Sicherheitsanalysen</h3>
-                        <p>Ich prüfe bestehende Websites auf Schwachstellen und liefere klare Befunde, damit Produkte besser werden.</p>
-                        <ul class="tags"><li>Testing</li><li>Schwachstellen</li><li>Befunde</li></ul>
+                        <h3>Sicherheits-Check</h3>
+                        <p>Ich teste deine Website auf Schwachstellen und sage dir klar, was zu tun ist.</p>
+                        <ul class="tags"><li>Tests</li><li>Schwachstellen</li></ul>
                     </article>
                     <article class="service service-end">
-                        <p class="label-sm">Alles aus einer Hand</p>
                         <p class="service-end-text">Code.<br>Server.<br>Sicherheit.</p>
-                        <a href="#kontakt" class="btn">Projekt anfragen <span aria-hidden="true">→</span></a>
+                        <div>
+                            <p class="service-end-sub">Alles aus einer Hand.</p>
+                            <a href="#kontakt" class="btn">Projekt anfragen</a>
+                        </div>
                     </article>
                 </div>
             </div>
         </section>
 
-        <!-- Zahlen -->
-        <section class="numbers" aria-label="Bilanz">
+        <section class="numbers" data-theme="signal" aria-label="In Zahlen">
             <div class="numbers-row">
-                <div class="num"><p class="num-value"><span class="odometer" data-value="400">400</span><span class="num-suffix">+</span></p><p class="label-sm">zufriedene Kunden</p></div>
-                <div class="num"><p class="num-value"><span class="odometer" data-value="40">40</span><span class="num-suffix">+</span></p><p class="label-sm">Kassensysteme in der Gastronomie</p></div>
-                <div class="num"><p class="num-value"><span class="odometer" data-value="04">04</span></p><p class="label-sm">Disziplinen, ein Ansprechpartner</p></div>
+                <div class="num">
+                    <p class="num-value"><span class="odometer" data-value="400">400</span><span class="num-suffix">+</span></p>
+                    <p class="num-label">zufriedene Kunden</p>
+                </div>
+                <div class="num">
+                    <p class="num-value"><span class="odometer" data-value="40">40</span><span class="num-suffix">+</span></p>
+                    <p class="num-label">Kassensysteme in der Gastro installiert</p>
+                </div>
             </div>
             <div class="marquee" aria-hidden="true">
                 <div class="marquee-track">
-                    <span>Webentwicklung</span><span>✳</span><span>Hosting</span><span>✳</span><span>Sicherheit</span><span>✳</span><span>Systemintegration</span><span>✳</span>
-                    <span>Webentwicklung</span><span>✳</span><span>Hosting</span><span>✳</span><span>Sicherheit</span><span>✳</span><span>Systemintegration</span><span>✳</span>
+                    <span>Websites</span><svg class="star"><use href="#star"/></svg><span>Server</span><svg class="star"><use href="#star"/></svg><span>Sicherheit</span><svg class="star"><use href="#star"/></svg><span>Kassensysteme</span><svg class="star"><use href="#star"/></svg>
+                    <span>Websites</span><svg class="star"><use href="#star"/></svg><span>Server</span><svg class="star"><use href="#star"/></svg><span>Sicherheit</span><svg class="star"><use href="#star"/></svg><span>Kassensysteme</span><svg class="star"><use href="#star"/></svg>
                 </div>
             </div>
         </section>
 
-        <!-- 03 — Praxis (gestapelte Karten) -->
-        <section class="practice" id="praxis">
-            <div class="practice-head">
-                <p class="label"><span>03</span> Praxis</p>
-                <h2 class="section-title">Was ich<br>bewege.</h2>
-            </div>
+        <section class="practice" id="erfahrung" data-theme="light" aria-labelledby="practice-title">
+            <h2 class="section-title" id="practice-title">Was ich<br>bewege.</h2>
             <div class="stack">
                 <article class="card" style="--i:0">
-                    <div class="card-top"><span>P—01</span><span>400+ Projekte</span></div>
-                    <h3>Webentwicklung<br>&amp; Code</h3>
-                    <p>Sauberer, wartbarer Code. Aus der Erfahrung von über 400 Webprojekten entstehen durchdachte Anwendungen, von der Datenbank bis zur Ladezeit.</p>
-                    <svg class="card-art" viewBox="0 0 300 300" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.2"><rect x="20" y="40" width="260" height="200" rx="2"/><path d="M20 70h260"/><circle cx="38" cy="55" r="4"/><circle cx="54" cy="55" r="4"/><circle cx="70" cy="55" r="4"/><path d="M45 100h90M60 120h140M60 140h110M45 160h60M60 180h150M60 200h80" stroke-width="5" stroke-linecap="round" opacity=".85"/></g></svg>
+                    <p class="card-top"><span>Heute</span><span>400+ Webprojekte</span></p>
+                    <h3>Web &amp; Server</h3>
+                    <p class="card-text">Websites, Web-Apps und sicheres Hosting. Sauberer Code, den man auch später noch versteht.</p>
+                    <svg class="card-art" viewBox="0 0 300 300" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><path d="M150 40 260 95 150 150 40 95Z"/><path d="M40 140l110 55 110-55"/><path d="M40 185l110 55 110-55"/><path d="M40 95v90M260 95v90M150 150v90" stroke-dasharray="3 6"/><path d="m105 92 45 22M125 80l70 35M150 70l40 20" stroke-width="5" stroke-linecap="round"/></g></svg>
                 </article>
                 <article class="card card-signal" style="--i:1">
-                    <div class="card-top"><span>P—02</span><span>Infrastruktur</span></div>
-                    <h3>Sicheres<br>Hosting</h3>
-                    <p>Beratung beim Serveraufbau, richtig konfigurierte Betriebssysteme und geschützte Unternehmensdaten. Damit eine gute Website auch sicher läuft.</p>
-                    <svg class="card-art" viewBox="0 0 300 300" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><path d="M150 30 250 70v70c0 65-45 110-100 130C95 250 50 205 50 140V70Z"/><path d="M150 60 225 90v50c0 48-33 82-75 97-42-15-75-49-75-97V90Z" stroke-dasharray="3 6"/><path d="m110 150 28 28 55-60" stroke-width="5"/></g></svg>
+                    <p class="card-top"><span>Gastronomie</span><span>40+ Systeme</span></p>
+                    <h3>Kassen&shy;systeme</h3>
+                    <p class="card-text">Hardware angeschlossen, Netzwerk eingerichtet, Kunden direkt vor Ort geschult.</p>
+                    <svg class="card-art" viewBox="0 0 300 300" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><rect x="60" y="120" width="180" height="120"/><rect x="85" y="40" width="130" height="80"/><path d="M60 200h180"/><path d="M85 145h20M120 145h20M155 145h20M85 170h20M120 170h20M155 170h20" stroke-width="6"/><path d="M215 60h40v-30" stroke-dasharray="3 5"/><path d="M110 70h80M110 90h50" stroke-width="4"/></g></svg>
                 </article>
                 <article class="card card-light" style="--i:2">
-                    <div class="card-top"><span>P—03</span><span>TikTok · Instagram</span></div>
-                    <h3>Social Media<br>&amp; Management</h3>
-                    <p>Im Influencer-Management habe ich Künstlern und Sängern geholfen, ihre Reichweite organisch aufzubauen und sich als Marke zu positionieren.</p>
+                    <p class="card-top"><span>Social Media</span><span>TikTok und Instagram</span></p>
+                    <h3>Influencer-<br>Management</h3>
+                    <p class="card-text">Ich habe Künstlern und Sängern geholfen, organisch Reichweite aufzubauen und eine eigene Marke zu werden.</p>
                     <svg class="card-art" viewBox="0 0 300 300" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><path d="M20 260C80 250 110 200 140 160s70-90 140-120"/><path d="M20 260h260M20 260V20" stroke-dasharray="3 6"/><circle cx="140" cy="160" r="6" fill="currentColor"/><circle cx="280" cy="40" r="8" fill="currentColor"/><circle cx="80" cy="235" r="5" fill="currentColor"/></g></svg>
                 </article>
                 <article class="card" style="--i:3">
-                    <div class="card-top"><span>P—04</span><span>40 Installationen</span></div>
-                    <h3>System&shy;integration</h3>
-                    <p>40 komplexe Kassensysteme in der Gastronomie: Hardware integrieren, Netzwerke einrichten und Kunden direkt vor Ort schulen.</p>
-                    <svg class="card-art" viewBox="0 0 300 300" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><rect x="60" y="120" width="180" height="120"/><rect x="85" y="40" width="130" height="80"/><path d="M60 200h180"/><path d="M85 145h20M120 145h20M155 145h20M85 170h20M120 170h20M155 170h20" stroke-width="6"/><path d="M215 60h40v-30" stroke-dasharray="3 5"/><path d="M110 70h80M110 90h50" stroke-width="4"/></g></svg>
+                    <p class="card-top"><span>Früher</span><span>Agenturleitung</span></p>
+                    <h3>Vopelo</h3>
+                    <p class="card-text">Ich habe die Agentur geleitet: Projekte geplant und Kunden direkt betreut. Ein abgeschlossenes Kapitel, das mir viel gebracht hat.</p>
+                    <svg class="card-art" viewBox="0 0 300 300" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><rect x="20" y="40" width="80" height="220"/><rect x="110" y="40" width="80" height="220"/><rect x="200" y="40" width="80" height="220"/><path d="M20 70h80M110 70h80M200 70h80"/><rect x="32" y="84" width="56" height="34" fill="currentColor"/><rect x="32" y="128" width="56" height="34"/><rect x="122" y="84" width="56" height="34"/><rect x="212" y="84" width="56" height="34" fill="currentColor"/><rect x="212" y="128" width="56" height="34" fill="currentColor"/><rect x="212" y="172" width="56" height="34"/></g></svg>
                 </article>
             </div>
         </section>
 
-        <!-- 04 — Stationen -->
-        <section class="stations" id="stationen">
-            <div class="stations-head">
-                <p class="label"><span>04</span> Stationen</p>
-                <figure class="stations-photo">
-                    <img src="assets/img/business-dither.png" alt="Ahmed Hasan im Anzug, Rasterdruck" width="600" height="764" loading="lazy">
-                </figure>
-            </div>
-            <ol class="stations-list">
-                <li class="station"><span class="station-no">S—01</span><h3>Agenturleitung <em>Vopelo</em></h3><p>Projektmanagement, Angebote und direkte Kundenbetreuung. Ein Kapitel, das erfolgreich abgeschlossen ist.</p></li>
-                <li class="station"><span class="station-no">S—02</span><h3>Influencer-Management</h3><p>Organischer Reichweitenaufbau für Künstler und Sänger auf TikTok und Instagram.</p></li>
-                <li class="station"><span class="station-no">S—03</span><h3>Systemintegration Gastronomie</h3><p>40 Kassensysteme mit Hardware, Netzwerk und Schulung vor Ort.</p></li>
-                <li class="station station-now"><span class="station-no">Heute</span><h3>Entwicklung &amp; Infrastruktur</h3><p>Webanwendungen, Server-Infrastruktur, sicheres Hosting und Sicherheitsanalysen.</p></li>
-            </ol>
-        </section>
-
-        <!-- 05 — Ablauf -->
-        <section class="process" aria-labelledby="process-title">
-            <p class="label"><span>05</span> Ablauf</p>
-            <h2 class="section-title" id="process-title">So entsteht<br>ein System.</h2>
+        <section class="process" id="ablauf" data-theme="light" aria-labelledby="process-title">
+            <h2 class="section-title" id="process-title">So läuft’s.</h2>
             <ol class="process-list">
-                <li><span>A</span><h3>Gespräch</h3><p>Sie schildern Ihr Vorhaben. Ich stelle die richtigen Fragen und schätze den Aufwand ehrlich ein.</p></li>
-                <li><span>B</span><h3>Konzept</h3><p>Technik, Umfang und Zeitplan werden klar festgelegt, ohne Fachchinesisch.</p></li>
-                <li><span>C</span><h3>Umsetzung</h3><p>Entwicklung, Einrichtung und Tests, mit regelmäßigen Zwischenständen.</p></li>
-                <li><span>D</span><h3>Betrieb</h3><p>Sicheres Hosting, Wartung und ein fester Ansprechpartner, auch nach dem Start.</p></li>
+                <li><span class="step" aria-hidden="true">1</span><h3>Reden</h3><p>Du erzählst, was du vorhast. Ich sage dir ehrlich, was es braucht.</p></li>
+                <li><span class="step" aria-hidden="true">2</span><h3>Planen</h3><p>Technik, Umfang und Zeitplan. Klar und ohne Fachchinesisch.</p></li>
+                <li><span class="step" aria-hidden="true">3</span><h3>Bauen</h3><p>Ich setze um, teste gründlich und halte dich auf dem Laufenden.</p></li>
+                <li><span class="step" aria-hidden="true">4</span><h3>Starten</h3><p>Deine Seite geht live. Und ich bleibe dein Ansprechpartner.</p></li>
             </ol>
         </section>
 
-        <!-- Kontakt -->
-        <section class="contact" id="kontakt">
-            <p class="label label-light"><span>06</span> Kontakt</p>
-            <h2 class="contact-title"><span class="contact-line">Bereit für</span><span class="contact-line">das nächste</span><span class="contact-line signal">System?</span></h2>
+        <section class="contact" id="kontakt" data-theme="dark" aria-labelledby="contact-title">
+            <h2 class="contact-title" id="contact-title">
+                <span class="contact-line"><span>Bereit für</span></span>
+                <span class="contact-line"><span>das nächste</span></span>
+                <span class="contact-line"><span>System?</span></span>
+            </h2>
             <div class="contact-grid">
-                <p>Ob neue Webanwendung, sicherer Server oder ein zweiter Blick auf Ihre bestehende Website: Schreiben Sie mir kurz, worum es geht.</p>
-                <a class="contact-mail" href="mailto:ahmedhasan@mail.de?subject=Projektanfrage">
-                    <span class="label-sm">E-Mail</span>
-                    <span class="contact-mail-addr">ahmedhasan@mail.de</span>
-                    <span class="contact-mail-arrow" aria-hidden="true">↗</span>
-                </a>
+                <p class="contact-text">Neue Website, sicherer Server oder ein zweiter Blick auf deine Seite? Schreib mir einfach.</p>
+                <div>
+                    <a class="contact-mail" href="mailto:ahmedhasan@mail.de?subject=Projektanfrage">ahmedhasan@mail.de</a>
+                    <div class="contact-actions">
+                        <a class="btn btn-light" href="mailto:ahmedhasan@mail.de?subject=Projektanfrage">E-Mail schreiben</a>
+                        <button class="btn btn-ghost" type="button" data-copy="ahmedhasan@mail.de">Adresse kopieren</button>
+                    </div>
+                </div>
             </div>
+            <p class="contact-time">Bei mir in Gummersbach ist es gerade <time data-clock>--:--</time> Uhr.</p>
         </section>
     </main>
 
-    <footer class="footer">
+    <footer class="footer" data-theme="dark">
         <p class="footer-big" aria-hidden="true">Ahmed Hasan</p>
         <div class="footer-row">
-            <span>© <span id="year">2026</span> Ahmed Hasan · Gummersbach</span>
-            <nav aria-label="Rechtliches"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav>
-            <a href="#top" class="to-top">Nach oben ↑</a>
+            <span>© <span data-year>2026</span> Ahmed Hasan, Gummersbach</span>
+            <nav aria-label="Rechtliches"><a href="impressum">Impressum</a><a href="datenschutz">Datenschutz</a></nav>
+            <a href="#top">Nach oben</a>
         </div>
     </footer>
+
+    <dialog class="palette" id="palette" aria-label="Schnellsuche">
+        <div class="palette-box">
+            <input class="palette-input" type="text" placeholder="Wohin willst du?" aria-label="Suchen" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="palette-list" aria-autocomplete="list">
+            <ul class="palette-list" id="palette-list" role="listbox" aria-label="Ergebnisse">
+                <li class="palette-item" id="pi-about" role="option" data-action="#ueber-mich" data-keywords="wer ahmed profil">Über mich <small>Abschnitt</small></li>
+                <li class="palette-item" id="pi-services" role="option" data-action="#leistungen" data-keywords="website web app datenbank server hosting sicherheit angebot">Leistungen <small>Abschnitt</small></li>
+                <li class="palette-item" id="pi-practice" role="option" data-action="#erfahrung" data-keywords="projekte kassensysteme vopelo social media">Erfahrung <small>Abschnitt</small></li>
+                <li class="palette-item" id="pi-process" role="option" data-action="#ablauf" data-keywords="ablauf schritte zusammenarbeit">Ablauf <small>Abschnitt</small></li>
+                <li class="palette-item" id="pi-contact" role="option" data-action="#kontakt" data-keywords="kontakt anfrage projekt schreiben">Kontakt <small>Abschnitt</small></li>
+                <li class="palette-item" id="pi-copy" role="option" data-action="copy" data-value="ahmedhasan@mail.de" data-keywords="email mail adresse kopieren">E-Mail-Adresse kopieren <small>ahmedhasan@mail.de</small></li>
+                <li class="palette-item" id="pi-mail" role="option" data-action="mailto:ahmedhasan@mail.de?subject=Projektanfrage" data-keywords="email mail schreiben">E-Mail schreiben <small>öffnet dein Mailprogramm</small></li>
+                <li class="palette-item" id="pi-imprint" role="option" data-action="impressum" data-keywords="rechtliches anbieter">Impressum <small>Seite</small></li>
+                <li class="palette-item" id="pi-privacy" role="option" data-action="datenschutz" data-keywords="rechtliches dsgvo daten">Datenschutz <small>Seite</small></li>
+                <li class="palette-item" id="pi-top" role="option" data-action="#top" data-keywords="start oben anfang">Nach oben <small>Abschnitt</small></li>
+            </ul>
+            <p class="palette-empty" hidden>Nichts gefunden. Probier „Kontakt“ oder „Server“.</p>
+            <p class="palette-foot"><span><kbd>↑</kbd> <kbd>↓</kbd> auswählen</span><span><kbd>Enter</kbd> öffnen</span><span><kbd>Esc</kbd> schließen</span></p>
+        </div>
+    </dialog>
 
     <script src="assets/vendor/lenis.min.js" defer></script>
     <script src="assets/vendor/gsap.min.js" defer></script>
     <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
-    <script src="script.js" defer></script>
+    <script src="js/site.js" defer></script>
+    <script src="js/home.js" defer></script>
 </body>
 </html>

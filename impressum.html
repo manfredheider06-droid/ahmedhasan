@@ -2,22 +2,25 @@
 <html lang="de">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Impressum — Ahmed Hasan</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Impressum – Ahmed Hasan</title>
     <meta name="robots" content="noindex, follow">
     <meta name="theme-color" content="#ECE9E2">
     <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
     <link rel="icon" type="image/png" href="assets/img/favicon.png">
-    <link rel="stylesheet" href="style.css">
+    <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/pages.css">
 </head>
-<body class="legal-page">
-    <header class="topbar">
-        <a href="index.html" class="topbar-name">Ahmed Hasan<sup>®</sup></a>
-        <a href="index.html" class="menu-btn">Zur Startseite <span class="menu-btn-icon" aria-hidden="true">←</span></a>
+<body class="page legal-page">
+    <a class="skip-link" href="#main">Zum Inhalt springen</a>
+    <header class="topbar is-scrolled">
+        <a href="./" class="topbar-name">Ahmed Hasan</a>
+        <a href="./" class="back-btn">Zur Startseite</a>
     </header>
-    <main class="legal">
+    <main class="legal" id="main">
         <div class="legal-inner">
-            <p class="label"><span>01</span> Rechtliches</p>
+            <p class="legal-kicker">Rechtliches</p>
             <h1>Impressum</h1>
             <div class="legal-card">
                 <h2>Angaben gemäß § 5 DDG</h2>
@@ -33,14 +36,14 @@
                 <h2>Urheberrecht</h2>
                 <p>Die Inhalte und Bilder dieser Website sind urheberrechtlich geschützt. Eine Vervielfältigung oder Weitergabe ist ohne schriftliche Zustimmung nicht gestattet.</p>
             </div>
-            <a class="btn legal-back" href="index.html"><span aria-hidden="true">←</span> Zurück zur Startseite</a>
+            <a class="btn legal-back" href="./">Zurück zur Startseite</a>
         </div>
     </main>
     <footer class="footer">
         <div class="footer-row">
-            <span>© 2026 Ahmed Hasan · Gummersbach</span>
-            <nav aria-label="Rechtliches"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav>
-            <a href="index.html">Startseite</a>
+            <span>© 2026 Ahmed Hasan, Gummersbach</span>
+            <nav aria-label="Rechtliches"><a href="impressum">Impressum</a><a href="datenschutz">Datenschutz</a></nav>
+            <a href="./">Startseite</a>
         </div>
     </footer>
 </body>
