@@ -2,27 +2,28 @@
 <html lang="de" class="no-js">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ahmed Hasan — Softwareentwickler & IT-Allrounder aus Gummersbach</title>
-    <meta name="description" content="Ahmed Hasan entwickelt Webanwendungen in C#, JavaScript und Python, baut sichere Server-Infrastrukturen auf und integriert IT-Systeme. Softwareentwickler aus Gummersbach.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Ahmed Hasan — Softwareentwicklung, Infrastruktur, Sicherheit</title>
+    <meta name="description" content="Ahmed Hasan, Softwareentwickler aus Gummersbach. Webanwendungen in C#, JavaScript und Python, sichere Server-Infrastruktur und Systemintegration. Vom ersten Interface bis zum stabilen Server.">
     <meta name="author" content="Ahmed Hasan">
-    <meta name="theme-color" content="#101827">
+    <meta name="theme-color" content="#ECE9E2">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="de_DE">
-    <meta property="og:title" content="Ahmed Hasan — Softwareentwickler & IT-Allrounder">
-    <meta property="og:description" content="Webentwicklung, sicheres Hosting und Systemintegration: vom ersten Interface bis zum stabilen Server.">
+    <meta property="og:title" content="Ahmed Hasan — Softwareentwicklung, Infrastruktur, Sicherheit">
+    <meta property="og:description" content="Ich mache aus Ideen Systeme. Webentwicklung, sicheres Hosting und Systemintegration aus Gummersbach.">
     <meta property="og:image" content="assets/img/og-image.jpg">
     <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
     <link rel="icon" type="image/png" href="assets/img/favicon.png">
     <link rel="apple-touch-icon" href="assets/img/favicon.png">
-    <link rel="preload" href="assets/fonts/manrope-variable.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="style.css">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Ahmed Hasan",
-        "jobTitle": "Softwareentwickler & IT-Allrounder",
+        "jobTitle": "Softwareentwickler",
         "email": "mailto:ahmedhasan@mail.de",
         "address": { "@type": "PostalAddress", "addressLocality": "Gummersbach", "addressCountry": "DE" },
         "knowsAbout": ["C#", "JavaScript", "Python", "SQL", "Webentwicklung", "Server-Hosting", "IT-Sicherheit", "Systemintegration"]
@@ -30,197 +31,229 @@
     </script>
 </head>
 <body>
-    <!-- Icons: Font Awesome Free 7 (CC BY 4.0, https://fontawesome.com/license/free) -->
-    <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true">
-    <symbol id="i-arrow-up-right" viewBox="0 0 512 512"><path d="M320 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l82.7 0-201.4 201.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L448 109.3 448 192c0 17.7 14.3 32 32 32s32-14.3 32-32l0-160c0-17.7-14.3-32-32-32L320 0zM80 96C35.8 96 0 131.8 0 176L0 432c0 44.2 35.8 80 80 80l256 0c44.2 0 80-35.8 80-80l0-80c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 80c0 8.8-7.2 16-16 16L80 448c-8.8 0-16-7.2-16-16l0-256c0-8.8 7.2-16 16-16l80 0c17.7 0 32-14.3 32-32s-14.3-32-32-32L80 96z"/></symbol>
-    <symbol id="i-arrow-down" viewBox="0 0 384 512"><path d="M169.4 502.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 402.7 224 32c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 370.7-105.4-105.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z"/></symbol>
-    <symbol id="i-arrow-right" viewBox="0 0 512 512"><path d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></symbol>
-    <symbol id="i-arrow-left" viewBox="0 0 512 512"><path d="M9.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 288 480 288c17.7 0 32-14.3 32-32s-14.3-32-32-32l-370.7 0 105.4-105.4c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></symbol>
-    <symbol id="i-location" viewBox="0 0 384 512"><path d="M0 188.6C0 84.4 86 0 192 0S384 84.4 384 188.6c0 119.3-120.2 262.3-170.4 316.8-11.8 12.8-31.5 12.8-43.3 0-50.2-54.5-170.4-197.5-170.4-316.8zM192 256a64 64 0 1 0 0-128 64 64 0 1 0 0 128z"/></symbol>
-    <symbol id="i-code" viewBox="0 0 576 512"><path d="M360.8 1.2c-17-4.9-34.7 5-39.6 22l-128 448c-4.9 17 5 34.7 22 39.6s34.7-5 39.6-22l128-448c4.9-17-5-34.7-22-39.6zm64.6 136.1c-12.5 12.5-12.5 32.8 0 45.3l73.4 73.4-73.4 73.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l96-96c12.5-12.5 12.5-32.8 0-45.3l-96-96c-12.5-12.5-32.8-12.5-45.3 0zm-274.7 0c-12.5-12.5-32.8-12.5-45.3 0l-96 96c-12.5 12.5-12.5 32.8 0 45.3l96 96c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L77.3 256 150.6 182.6c12.5-12.5 12.5-32.8 0-45.3z"/></symbol>
-    <symbol id="i-database" viewBox="0 0 448 512"><path d="M448 205.8c-14.8 9.8-31.8 17.7-49.5 24-47 16.8-108.7 26.2-174.5 26.2S96.4 246.5 49.5 229.8c-17.6-6.3-34.7-14.2-49.5-24L0 288c0 44.2 100.3 80 224 80s224-35.8 224-80l0-82.2zm0-77.8l0-48C448 35.8 347.7 0 224 0S0 35.8 0 80l0 48c0 44.2 100.3 80 224 80s224-35.8 224-80zM398.5 389.8C351.6 406.5 289.9 416 224 416S96.4 406.5 49.5 389.8c-17.6-6.3-34.7-14.2-49.5-24L0 432c0 44.2 100.3 80 224 80s224-35.8 224-80l0-66.2c-14.8 9.8-31.8 17.7-49.5 24z"/></symbol>
-    <symbol id="i-server" viewBox="0 0 448 512"><path d="M64 32C28.7 32 0 60.7 0 96l0 64c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64l0-64c0-35.3-28.7-64-64-64L64 32zm216 72a24 24 0 1 1 0 48 24 24 0 1 1 0-48zm56 24a24 24 0 1 1 48 0 24 24 0 1 1 -48 0zM64 288c-35.3 0-64 28.7-64 64l0 64c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64l0-64c0-35.3-28.7-64-64-64L64 288zm216 72a24 24 0 1 1 0 48 24 24 0 1 1 0-48zm56 24a24 24 0 1 1 48 0 24 24 0 1 1 -48 0z"/></symbol>
-    <symbol id="i-shield" viewBox="0 0 512 512"><path d="M256 0c4.6 0 9.2 1 13.4 2.9L457.8 82.8c22 9.3 38.4 31 38.3 57.2-.5 99.2-41.3 280.7-213.6 363.2-16.7 8-36.1 8-52.8 0-172.4-82.5-213.1-264-213.6-363.2-.1-26.2 16.3-47.9 38.3-57.2L242.7 2.9C246.9 1 251.4 0 256 0zm0 66.8l0 378.1c138-66.8 175.1-214.8 176-303.4l-176-74.6 0 0z"/></symbol>
-    <symbol id="i-network" viewBox="0 0 576 512"><path d="M248 88l80 0 0 48-80 0 0-48zm-8-56c-26.5 0-48 21.5-48 48l0 64c0 26.5 21.5 48 48 48l16 0 0 32-224 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l96 0 0 32-16 0c-26.5 0-48 21.5-48 48l0 64c0 26.5 21.5 48 48 48l96 0c26.5 0 48-21.5 48-48l0-64c0-26.5-21.5-48-48-48l-16 0 0-32 192 0 0 32-16 0c-26.5 0-48 21.5-48 48l0 64c0 26.5 21.5 48 48 48l96 0c26.5 0 48-21.5 48-48l0-64c0-26.5-21.5-48-48-48l-16 0 0-32 96 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-224 0 0-32 16 0c26.5 0 48-21.5 48-48l0-64c0-26.5-21.5-48-48-48l-96 0zM448 376l8 0 0 48-80 0 0-48 72 0zm-256 0l8 0 0 48-80 0 0-48 72 0z"/></symbol>
-    <symbol id="i-tiktok" viewBox="0 0 448 512"><path d="M448.5 209.9c-44 .1-87-13.6-122.8-39.2l0 178.7c0 33.1-10.1 65.4-29 92.6s-45.6 48-76.6 59.6-64.8 13.5-96.9 5.3-60.9-25.9-82.7-50.8-35.3-56-39-88.9 2.9-66.1 18.6-95.2 40-52.7 69.6-67.7 62.9-20.5 95.7-16l0 89.9c-15-4.7-31.1-4.6-46 .4s-27.9 14.6-37 27.3-14 28.1-13.9 43.9 5.2 31 14.5 43.7 22.4 22.1 37.4 26.9 31.1 4.8 46-.1 28-14.4 37.2-27.1 14.2-28.1 14.2-43.8l0-349.4 88 0c-.1 7.4 .6 14.9 1.9 22.2 3.1 16.3 9.4 31.9 18.7 45.7s21.3 25.6 35.2 34.6c19.9 13.1 43.2 20.1 67 20.1l0 87.4z"/></symbol>
-    <symbol id="i-register" viewBox="0 0 512 512"><path d="M96 0C60.7 0 32 28.7 32 64s28.7 64 64 64l48 0 0 32-57 0c-31.6 0-58.5 23.1-63.3 54.4L1.1 364.1C.4 368.8 0 373.6 0 378.4L0 448c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-69.6c0-4.8-.4-9.6-1.1-14.4L488.2 214.4C483.5 183.1 456.6 160 425 160l-217 0 0-32 48 0c35.3 0 64-28.7 64-64S291.3 0 256 0L96 0zm0 48l160 0c8.8 0 16 7.2 16 16s-7.2 16-16 16L96 80c-8.8 0-16-7.2-16-16s7.2-16 16-16zM64 424c0-13.3 10.7-24 24-24l336 0c13.3 0 24 10.7 24 24s-10.7 24-24 24L88 448c-13.3 0-24-10.7-24-24zm48-160a24 24 0 1 1 0-48 24 24 0 1 1 0 48zm120-24a24 24 0 1 1 -48 0 24 24 0 1 1 48 0zM160 344a24 24 0 1 1 0-48 24 24 0 1 1 0 48zM328 240a24 24 0 1 1 -48 0 24 24 0 1 1 48 0zM256 344a24 24 0 1 1 0-48 24 24 0 1 1 0 48zM424 240a24 24 0 1 1 -48 0 24 24 0 1 1 48 0zM352 344a24 24 0 1 1 0-48 24 24 0 1 1 0 48z"/></symbol>
-    <symbol id="i-mail" viewBox="0 0 512 512"><path d="M48 64c-26.5 0-48 21.5-48 48 0 15.1 7.1 29.3 19.2 38.4l208 156c17.1 12.8 40.5 12.8 57.6 0l208-156c12.1-9.1 19.2-23.3 19.2-38.4 0-26.5-21.5-48-48-48L48 64zM0 196L0 384c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-188-198.4 148.8c-34.1 25.6-81.1 25.6-115.2 0L0 196z"/></symbol>
-    <symbol id="i-menu" viewBox="0 0 448 512"><path d="M0 96C0 78.3 14.3 64 32 64l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 128C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 288c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32L32 448c-17.7 0-32-14.3-32-32s14.3-32 32-32l384 0c17.7 0 32 14.3 32 32z"/></symbol>
-    <symbol id="i-close" viewBox="0 0 384 512"><path d="M55.1 73.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L147.2 256 9.9 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L192.5 301.3 329.9 438.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L237.8 256 375.1 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L192.5 210.7 55.1 73.4z"/></symbol>
-    <symbol id="i-check" viewBox="0 0 448 512"><path d="M434.8 70.1c14.3 10.4 17.5 30.4 7.1 44.7l-256 352c-5.5 7.6-14 12.3-23.4 13.1s-18.5-2.7-25.1-9.3l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l101.5 101.5 234-321.7c10.4-14.3 30.4-17.5 44.7-7.1z"/></symbol>
-    <symbol id="i-bug" viewBox="0 0 576 512"><path d="M192 96c0-53 43-96 96-96s96 43 96 96l0 3.6c0 15.7-12.7 28.4-28.4 28.4l-135.1 0c-15.7 0-28.4-12.7-28.4-28.4l0-3.6zm345.6 12.8c10.6 14.1 7.7 34.2-6.4 44.8l-97.8 73.3c5.3 8.9 9.3 18.7 11.8 29.1l98.8 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-96 0 0 32c0 2.6-.1 5.3-.2 7.9l83.4 62.5c14.1 10.6 17 30.7 6.4 44.8s-30.7 17-44.8 6.4l-63.1-47.3c-23.2 44.2-66.5 76.2-117.7 83.9L312 280c0-13.3-10.7-24-24-24s-24 10.7-24 24l0 230.2c-51.2-7.7-94.5-39.7-117.7-83.9L83.2 473.6c-14.1 10.6-34.2 7.7-44.8-6.4s-7.7-34.2 6.4-44.8l83.4-62.5c-.1-2.6-.2-5.2-.2-7.9l0-32-96 0c-17.7 0-32-14.3-32-32s14.3-32 32-32l98.8 0c2.5-10.4 6.5-20.2 11.8-29.1L44.8 153.6c-14.1-10.6-17-30.7-6.4-44.8s30.7-17 44.8-6.4L192 184c12.3-5.1 25.8-8 40-8l112 0c14.2 0 27.7 2.8 40 8l108.8-81.6c14.1-10.6 34.2-7.7 44.8 6.4z"/></symbol>
-    </svg>    <a class="skip-link" href="#main">Zum Inhalt springen</a>
-    <div class="cursor-glow" aria-hidden="true"></div>
+    <a class="skip-link" href="#main">Zum Inhalt springen</a>
+    <div class="progress" aria-hidden="true"><span></span></div>
 
-    <header class="site-header">
-        <a class="brand" href="#top" aria-label="Ahmed Hasan – zur Startseite">
-            <img src="assets/img/avatar.webp" alt="" class="brand-mark" width="36" height="36">
-            <span>Ahmed Hasan<span class="brand-dot">.</span></span>
-        </a>
-        <nav class="nav-links" id="site-nav" aria-label="Hauptnavigation">
-            <a href="#profil">Profil</a>
+    <!-- Kopfzeile -->
+    <header class="topbar">
+        <a href="#top" class="topbar-name" aria-label="Ahmed Hasan – nach oben">Ahmed Hasan<sup>®</sup></a>
+        <p class="topbar-clock" aria-label="Ortszeit Gummersbach"><span class="dot"></span>Gummersbach <time id="clock">--:--:--</time></p>
+        <nav class="topbar-nav" aria-label="Schnellnavigation">
             <a href="#leistungen">Leistungen</a>
             <a href="#praxis">Praxis</a>
-            <a href="#ablauf">Ablauf</a>
-            <a href="#kontakt" class="nav-cta">Projekt anfragen <svg class="icon"><use href="#i-arrow-right"/></svg></a>
+            <a href="#kontakt">Kontakt</a>
         </nav>
-        <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menü öffnen">
-            <svg class="icon icon-open"><use href="#i-menu"/></svg>
-            <svg class="icon icon-close"><use href="#i-close"/></svg>
-        </button>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span class="menu-btn-label">Menü</span><span class="menu-btn-icon" aria-hidden="true"></span></button>
     </header>
 
+    <!-- Vollbild-Menü -->
+    <div class="menu" id="menu" hidden>
+        <nav aria-label="Hauptmenü">
+            <ol>
+                <li><a href="#manifest"><span>01</span>Haltung</a></li>
+                <li><a href="#leistungen"><span>02</span>Leistungen</a></li>
+                <li><a href="#praxis"><span>03</span>Praxis</a></li>
+                <li><a href="#stationen"><span>04</span>Stationen</a></li>
+                <li><a href="#kontakt"><span>05</span>Kontakt</a></li>
+            </ol>
+        </nav>
+        <div class="menu-foot">
+            <a href="mailto:ahmedhasan@mail.de">ahmedhasan@mail.de</a>
+            <span>51°02′ N · 7°34′ O</span>
+        </div>
+    </div>
+
     <main id="main">
+
+        <!-- 00 — Einstieg -->
         <section class="hero" id="top">
-            <div class="hero-grid-bg" aria-hidden="true"></div>
-            <div class="section-shell hero-inner">
-                <div class="hero-copy reveal">
-                    <p class="eyebrow"><span class="status-dot"></span> Softwareentwicklung · Infrastruktur · Sicherheit</p>
-                    <h1>Ich mache aus <em>Ideen</em> <span class="outline-word">Systeme.</span></h1>
-                    <p class="hero-text">Ich bin Ahmed Hasan, Softwareentwickler und IT-Allrounder aus Gummersbach. Ich begleite Projekte auf dem ganzen Weg: vom ersten Interface bis zum stabilen, sicher gehosteten Server.</p>
-                    <div class="hero-actions">
-                        <a href="#kontakt" class="button button-primary">Projekt besprechen <svg class="icon"><use href="#i-arrow-right"/></svg></a>
-                        <a href="#leistungen" class="text-link">Leistungen ansehen <svg class="icon"><use href="#i-arrow-down"/></svg></a>
-                    </div>
-                    <ul class="hero-facts" aria-label="Kurzprofil">
-                        <li><strong>400+</strong><span>Kunden betreut</span></li>
-                        <li><strong>40+</strong><span>Kassensysteme installiert</span></li>
-                        <li><strong>Fullstack</strong><span>Frontend · Backend · Server</span></li>
-                    </ul>
-                </div>
-                <div class="hero-visual reveal reveal-delay">
-                    <div class="orbit orbit-one" aria-hidden="true"></div>
-                    <div class="orbit orbit-two" aria-hidden="true"></div>
-                    <figure class="portrait-frame">
-                        <span class="portrait-label">AH / 2026</span>
-                        <picture>
-                            <source srcset="assets/img/ahmed-hasan-portrait.webp" type="image/webp">
-                            <img src="assets/img/ahmed-hasan-portrait.jpg" alt="Porträt von Ahmed Hasan" class="portrait" width="900" height="900" fetchpriority="high">
-                        </picture>
-                    </figure>
-                    <div class="floating-note note-top"><span>01</span><strong>Sauber gebaut. Sicher betrieben.</strong></div>
-                    <div class="floating-note note-bottom"><svg class="icon"><use href="#i-location"/></svg> Gummersbach, DE</div>
-                </div>
+            <div class="hero-meta">
+                <span>[ Portfolio · Ausgabe 2026 ]</span>
+                <span>Softwareentwicklung<br>Infrastruktur<br>Sicherheit</span>
+                <span class="hide-sm">C# · JavaScript · Python · SQL</span>
+                <span class="align-r">51°02′ N<br>7°34′ O</span>
             </div>
-            <div class="tech-strip" aria-label="Technologien">
-                <div class="tech-track">
-                    <span>C#</span><span>JavaScript</span><span>Python</span><span>SQL</span><span>HTML &amp; CSS</span><span>Server-Hosting</span><span>Netzwerke</span><span>Betriebssysteme</span><span>Sicherheitsanalysen</span><span>Kassensysteme</span>
-                    <span aria-hidden="true">C#</span><span aria-hidden="true">JavaScript</span><span aria-hidden="true">Python</span><span aria-hidden="true">SQL</span><span aria-hidden="true">HTML &amp; CSS</span><span aria-hidden="true">Server-Hosting</span><span aria-hidden="true">Netzwerke</span><span aria-hidden="true">Betriebssysteme</span><span aria-hidden="true">Sicherheitsanalysen</span><span aria-hidden="true">Kassensysteme</span>
+
+            <h1 class="hero-title" aria-label="Ahmed Hasan">
+                <span class="hero-line" data-line="1"><span class="stretch">Ahmed</span></span>
+                <span class="hero-line" data-line="2"><span class="stretch">Hasan</span></span>
+            </h1>
+
+            <figure class="hero-portrait" data-reveal-photo>
+                <img class="dither" src="assets/img/portrait-dither.png" alt="Porträt von Ahmed Hasan im Rasterdruck" width="680" height="892">
+                <picture class="photo" aria-hidden="true">
+                    <source srcset="assets/img/portrait-color.webp" type="image/webp">
+                    <img src="assets/img/portrait-color.jpg" alt="" width="680" height="893">
+                </picture>
+                <figcaption><span>Abb. 01</span><span class="hint-fine">Bild berühren</span></figcaption>
+            </figure>
+
+            <div class="hero-foot">
+                <p class="hero-intro">Ich mache aus Ideen <mark>Systeme</mark>: Webanwendungen, Server und Netzwerke, die im Alltag einfach funktionieren.</p>
+                <a href="#manifest" class="scroll-hint"><span class="scroll-hint-line" aria-hidden="true"></span>Weiter scrollen</a>
+            </div>
+        </section>
+
+        <!-- 01 — Manifest -->
+        <section class="manifest" id="manifest">
+            <p class="label"><span>01</span> Haltung</p>
+            <p class="manifest-text" data-words>Ich bin Entwickler und IT-Allrounder. Ich denke Projekte vom ersten Pixel bis zum letzten Server-Port. Code, der sauber ist. Hosting, das sicher ist. Und ein Ansprechpartner, der beides versteht.</p>
+            <div class="manifest-grid">
+                <div><span class="label-sm">Früher</span><p>Leitung der Agentur <strong>Vopelo</strong>: Projektmanagement und direkte Kundenbetreuung.</p></div>
+                <div><span class="label-sm">Heute</span><p>Fullstack-Entwicklung in C#, JavaScript und Python, relationale SQL-Datenbanken, Server-Infrastruktur.</p></div>
+                <div><span class="label-sm">Nebenbei</span><p>Freiwillige Sicherheitsanalysen, um Schwachstellen in bestehenden Websites zu finden und zu beheben.</p></div>
+            </div>
+        </section>
+
+        <!-- 02 — Leistungen (horizontal) -->
+        <section class="services" id="leistungen">
+            <div class="services-head">
+                <p class="label"><span>02</span> Leistungen</p>
+                <h2 class="section-title">Vier Disziplinen.<br>Ein Ansprechpartner.</h2>
+            </div>
+            <div class="services-pin">
+                <div class="services-track">
+                    <article class="service">
+                        <header><span class="service-no">01</span><span class="label-sm">Frontend · Backend</span></header>
+                        <svg class="service-art" viewBox="0 0 400 260" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5"><path d="M110 60 50 130l60 70M290 60l60 70-60 70M230 40l-60 180"/><path class="draw" d="M20 240h360" stroke-dasharray="4 6"/><circle cx="200" cy="130" r="118" stroke-dasharray="2 8"/></g></svg>
+                        <h3>Fullstack-Entwicklung</h3>
+                        <p>Robuste Backends und Frontends, die sich gut anfühlen. Von der Datenbank bis zur Ladezeit.</p>
+                        <ul class="tags"><li>C#</li><li>JavaScript</li><li>Python</li><li>HTML/CSS</li></ul>
+                    </article>
+                    <article class="service">
+                        <header><span class="service-no">02</span><span class="label-sm">Daten</span></header>
+                        <svg class="service-art" viewBox="0 0 400 260" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="200" cy="50" rx="110" ry="26"/><path d="M90 50v50c0 14 49 26 110 26s110-12 110-26V50M90 100v50c0 14 49 26 110 26s110-12 110-26v-50M90 150v50c0 14 49 26 110 26s110-12 110-26v-50"/><path d="M330 75h50M330 125h50M330 175h50" stroke-dasharray="3 5"/><circle cx="380" cy="75" r="4" fill="currentColor"/><circle cx="380" cy="125" r="4" fill="currentColor"/><circle cx="380" cy="175" r="4" fill="currentColor"/></g></svg>
+                        <h3>SQL &amp; Datenbanken</h3>
+                        <p>Strukturierte Daten, effiziente Abfragen und Systeme, die mit dem Projekt mitwachsen.</p>
+                        <ul class="tags"><li>SQL</li><li>Datenmodelle</li><li>Abfragen</li></ul>
+                    </article>
+                    <article class="service">
+                        <header><span class="service-no">03</span><span class="label-sm">Infrastruktur</span></header>
+                        <svg class="service-art" viewBox="0 0 400 260" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5"><rect x="110" y="20" width="180" height="220"/><path d="M110 75h180M110 130h180M110 185h180"/><path d="M130 47h70M130 102h70M130 157h70M130 212h70" stroke-width="3"/><circle cx="265" cy="47" r="5" fill="currentColor"/><circle cx="265" cy="102" r="5"/><circle cx="265" cy="157" r="5" fill="currentColor"/><circle cx="265" cy="212" r="5"/><path d="M20 130h90M290 130h90M20 130V60M380 130v70" stroke-dasharray="4 6"/></g></svg>
+                        <h3>Server &amp; Hosting</h3>
+                        <p>Viele haben eine gute Website, aber ein unsicheres Hosting. Ich baue Server auf, konfiguriere Betriebssysteme richtig und schütze Daten.</p>
+                        <ul class="tags"><li>Server</li><li>Betriebssysteme</li><li>Netzwerke</li></ul>
+                    </article>
+                    <article class="service">
+                        <header><span class="service-no">04</span><span class="label-sm">Sicherheit</span></header>
+                        <svg class="service-art" viewBox="0 0 400 260" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="200" cy="130" r="110"/><circle cx="200" cy="130" r="75" stroke-dasharray="3 6"/><circle cx="200" cy="130" r="40"/><path d="M200 10v240M80 130h240"/><path class="sweep" d="M200 130 278 52"/><circle cx="252" cy="92" r="6" fill="currentColor"/><circle cx="150" cy="178" r="4" fill="currentColor"/></g></svg>
+                        <h3>QA &amp; Sicherheitsanalysen</h3>
+                        <p>Ich prüfe bestehende Websites auf Schwachstellen und liefere klare Befunde, damit Produkte besser werden.</p>
+                        <ul class="tags"><li>Testing</li><li>Schwachstellen</li><li>Befunde</li></ul>
+                    </article>
+                    <article class="service service-end">
+                        <p class="label-sm">Alles aus einer Hand</p>
+                        <p class="service-end-text">Code.<br>Server.<br>Sicherheit.</p>
+                        <a href="#kontakt" class="btn">Projekt anfragen <span aria-hidden="true">→</span></a>
+                    </article>
                 </div>
             </div>
         </section>
 
-        <section id="profil" class="section-shell about-section">
-            <div class="section-intro reveal"><span class="section-number">01 / 05</span><p class="eyebrow">Profil</p></div>
-            <div class="about-layout">
-                <div class="about-side reveal">
-                    <h2 class="display-title">Technik, die <em>weiterdenkt.</em></h2>
-                    <figure class="about-photo">
-                        <picture>
-                            <source srcset="assets/img/ahmed-hasan-business.webp" type="image/webp">
-                            <img src="assets/img/ahmed-hasan-business.jpg" alt="Ahmed Hasan im Anzug" width="858" height="1094" loading="lazy">
-                        </picture>
-                        <figcaption>Ahmed Hasan · Softwareentwickler</figcaption>
-                    </figure>
-                </div>
-                <div class="about-copy reveal reveal-delay">
-                    <p class="lead"><strong>Hi, ich bin Ahmed, Entwickler und IT-Allrounder.</strong> Schon früh habe ich meine Begeisterung für Code, Server und das Lösen von Problemen entdeckt.</p>
-                    <p>Früher habe ich die Agentur <strong>Vopelo</strong> geleitet. Dort habe ich viel Praxis im Projektmanagement und in der direkten Kundenbetreuung gesammelt. Nach diesem erfolgreich abgeschlossenen Kapitel konzentriere ich mich ganz auf das, was mich am meisten begeistert: solides technisches Handwerk.</p>
-                    <p>Heute entwickle ich durchdachte Webanwendungen im Frontend und Backend. Ich programmiere in C#, JavaScript und Python, baue relationale SQL-Datenbanken auf und kenne mich tiefgehend mit Betriebssystemen aus.</p>
-                    <p>Für mich hört IT nicht beim Code auf. Ich baue Server-Infrastrukturen auf, helfe Menschen und Unternehmen, ihre Projekte sicher zu hosten, und prüfe bestehende Websites in freiwilligen Sicherheitsanalysen auf Schwachstellen.</p>
-                    <ul class="check-list">
-                        <li><svg class="icon"><use href="#i-check"/></svg> Ein Ansprechpartner für Code, Server und Sicherheit</li>
-                        <li><svg class="icon"><use href="#i-check"/></svg> Erfahrung aus Agenturleitung und Kundenprojekten</li>
-                        <li><svg class="icon"><use href="#i-check"/></svg> Persönliche Betreuung, auch direkt vor Ort</li>
-                    </ul>
-                </div>
+        <!-- Zahlen -->
+        <section class="numbers" aria-label="Bilanz">
+            <div class="numbers-row">
+                <div class="num"><p class="num-value"><span class="odometer" data-value="400">400</span><span class="num-suffix">+</span></p><p class="label-sm">zufriedene Kunden</p></div>
+                <div class="num"><p class="num-value"><span class="odometer" data-value="40">40</span><span class="num-suffix">+</span></p><p class="label-sm">Kassensysteme in der Gastronomie</p></div>
+                <div class="num"><p class="num-value"><span class="odometer" data-value="04">04</span></p><p class="label-sm">Disziplinen, ein Ansprechpartner</p></div>
             </div>
-            <div class="principles reveal">
-                <div><span>01</span><h3>Klarheit</h3><p>Komplexe Aufgaben werden zu verständlichen Lösungen.</p></div>
-                <div><span>02</span><h3>Substanz</h3><p>Sauberer Code, der heute funktioniert und morgen trägt.</p></div>
-                <div><span>03</span><h3>Verantwortung</h3><p>Digitale Systeme brauchen Sicherheit und Verlässlichkeit.</p></div>
-            </div>
-        </section>
-
-        <section id="leistungen" class="dark-section">
-            <div class="section-shell">
-                <div class="section-heading reveal">
-                    <div><span class="section-number">02 / 05</span><p class="eyebrow">Leistungen &amp; Stack</p></div>
-                    <h2>Mein <em>Werkzeug.</em></h2>
-                </div>
-                <div class="skills-list">
-                    <article class="skill-row reveal"><span class="skill-index">01</span><svg class="icon skill-icon"><use href="#i-code"/></svg><div><h3>Fullstack-Entwicklung</h3><p>C#, Python und JavaScript: robuste Backends und Frontends, die sich gut anfühlen.</p></div><ul class="skill-tags"><li>C#</li><li>Python</li><li>JavaScript</li></ul></article>
-                    <article class="skill-row reveal"><span class="skill-index">02</span><svg class="icon skill-icon"><use href="#i-database"/></svg><div><h3>SQL &amp; Datenbanken</h3><p>Strukturierte Daten, effiziente Abfragen und Systeme, die mitwachsen.</p></div><ul class="skill-tags"><li>SQL</li><li>Datenmodelle</li></ul></article>
-                    <article class="skill-row reveal"><span class="skill-index">03</span><svg class="icon skill-icon"><use href="#i-server"/></svg><div><h3>Server &amp; Hosting</h3><p>Betriebssysteme, Netzwerke und sichere Infrastruktur für den Alltag.</p></div><ul class="skill-tags"><li>Server</li><li>Netzwerke</li></ul></article>
-                    <article class="skill-row reveal"><span class="skill-index">04</span><svg class="icon skill-icon"><use href="#i-bug"/></svg><div><h3>QA &amp; Sicherheitsanalysen</h3><p>Freiwillige Sicherheitsanalysen, klare Befunde und bessere Produkte.</p></div><ul class="skill-tags"><li>Testing</li><li>Security</li></ul></article>
+            <div class="marquee" aria-hidden="true">
+                <div class="marquee-track">
+                    <span>Webentwicklung</span><span>✳</span><span>Hosting</span><span>✳</span><span>Sicherheit</span><span>✳</span><span>Systemintegration</span><span>✳</span>
+                    <span>Webentwicklung</span><span>✳</span><span>Hosting</span><span>✳</span><span>Sicherheit</span><span>✳</span><span>Systemintegration</span><span>✳</span>
                 </div>
             </div>
         </section>
 
-        <section id="bilanz" class="numbers-section">
-            <div class="section-shell">
-                <div class="section-intro reveal"><span class="section-number">03 / 05</span><p class="eyebrow">Bilanz</p></div>
-                <div class="numbers-grid">
-                    <div class="number-item reveal"><p class="number"><span class="counter" data-target="400">400</span><span class="suffix">+</span></p><p class="number-label">zufriedene Kunden</p></div>
-                    <div class="number-item reveal reveal-delay"><p class="number"><span class="counter" data-target="40">40</span><span class="suffix">+</span></p><p class="number-label">Kassensysteme in der Gastronomie</p></div>
-                    <div class="number-item reveal reveal-delay-2"><p class="number"><span>1</span><span class="suffix">×</span></p><p class="number-label">Ansprechpartner für Code, Server &amp; Sicherheit</p></div>
-                </div>
+        <!-- 03 — Praxis (gestapelte Karten) -->
+        <section class="practice" id="praxis">
+            <div class="practice-head">
+                <p class="label"><span>03</span> Praxis</p>
+                <h2 class="section-title">Was ich<br>bewege.</h2>
+            </div>
+            <div class="stack">
+                <article class="card" style="--i:0">
+                    <div class="card-top"><span>P—01</span><span>400+ Projekte</span></div>
+                    <h3>Webentwicklung<br>&amp; Code</h3>
+                    <p>Sauberer, wartbarer Code. Aus der Erfahrung von über 400 Webprojekten entstehen durchdachte Anwendungen, von der Datenbank bis zur Ladezeit.</p>
+                    <svg class="card-art" viewBox="0 0 300 300" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.2"><rect x="20" y="40" width="260" height="200" rx="2"/><path d="M20 70h260"/><circle cx="38" cy="55" r="4"/><circle cx="54" cy="55" r="4"/><circle cx="70" cy="55" r="4"/><path d="M45 100h90M60 120h140M60 140h110M45 160h60M60 180h150M60 200h80" stroke-width="5" stroke-linecap="round" opacity=".85"/></g></svg>
+                </article>
+                <article class="card card-signal" style="--i:1">
+                    <div class="card-top"><span>P—02</span><span>Infrastruktur</span></div>
+                    <h3>Sicheres<br>Hosting</h3>
+                    <p>Beratung beim Serveraufbau, richtig konfigurierte Betriebssysteme und geschützte Unternehmensdaten. Damit eine gute Website auch sicher läuft.</p>
+                    <svg class="card-art" viewBox="0 0 300 300" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><path d="M150 30 250 70v70c0 65-45 110-100 130C95 250 50 205 50 140V70Z"/><path d="M150 60 225 90v50c0 48-33 82-75 97-42-15-75-49-75-97V90Z" stroke-dasharray="3 6"/><path d="m110 150 28 28 55-60" stroke-width="5"/></g></svg>
+                </article>
+                <article class="card card-light" style="--i:2">
+                    <div class="card-top"><span>P—03</span><span>TikTok · Instagram</span></div>
+                    <h3>Social Media<br>&amp; Management</h3>
+                    <p>Im Influencer-Management habe ich Künstlern und Sängern geholfen, ihre Reichweite organisch aufzubauen und sich als Marke zu positionieren.</p>
+                    <svg class="card-art" viewBox="0 0 300 300" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><path d="M20 260C80 250 110 200 140 160s70-90 140-120"/><path d="M20 260h260M20 260V20" stroke-dasharray="3 6"/><circle cx="140" cy="160" r="6" fill="currentColor"/><circle cx="280" cy="40" r="8" fill="currentColor"/><circle cx="80" cy="235" r="5" fill="currentColor"/></g></svg>
+                </article>
+                <article class="card" style="--i:3">
+                    <div class="card-top"><span>P—04</span><span>40 Installationen</span></div>
+                    <h3>System&shy;integration</h3>
+                    <p>40 komplexe Kassensysteme in der Gastronomie: Hardware integrieren, Netzwerke einrichten und Kunden direkt vor Ort schulen.</p>
+                    <svg class="card-art" viewBox="0 0 300 300" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><rect x="60" y="120" width="180" height="120"/><rect x="85" y="40" width="130" height="80"/><path d="M60 200h180"/><path d="M85 145h20M120 145h20M155 145h20M85 170h20M120 170h20M155 170h20" stroke-width="6"/><path d="M215 60h40v-30" stroke-dasharray="3 5"/><path d="M110 70h80M110 90h50" stroke-width="4"/></g></svg>
+                </article>
             </div>
         </section>
 
-        <section id="praxis" class="dark-section expertise-section">
-            <div class="section-shell">
-                <div class="section-heading reveal">
-                    <div><span class="section-number">04 / 05</span><p class="eyebrow">Praxis</p></div>
-                    <h2>Was ich <em>bewege.</em></h2>
-                </div>
-                <div class="expertise-grid">
-                    <article class="expertise-card reveal"><div class="card-top"><span class="card-number">01</span><svg class="icon"><use href="#i-network"/></svg></div><h3>Webentwicklung &amp; Code</h3><p>Sauberer, wartbarer Code. Mit der Erfahrung aus über 400 Webprojekten entstehen durchdachte Webanwendungen: von der Datenbank bis zur Ladezeit.</p></article>
-                    <article class="expertise-card reveal reveal-delay"><div class="card-top"><span class="card-number">02</span><svg class="icon"><use href="#i-shield"/></svg></div><h3>Sicheres Hosting</h3><p>Viele haben eine gute Website, aber ein unsicheres Hosting. Ich berate beim Serveraufbau, konfiguriere Betriebssysteme richtig und schütze Unternehmensdaten.</p></article>
-                    <article class="expertise-card reveal"><div class="card-top"><span class="card-number">03</span><svg class="icon"><use href="#i-tiktok"/></svg></div><h3>Social Media &amp; Management</h3><p>Im Influencer-Management habe ich Künstlern und Sängern geholfen, ihre Reichweite auf TikTok und Instagram organisch aufzubauen und sich als Marke zu positionieren.</p></article>
-                    <article class="expertise-card reveal reveal-delay"><div class="card-top"><span class="card-number">04</span><svg class="icon"><use href="#i-register"/></svg></div><h3>Systemintegration</h3><p>40 komplexe Kassensysteme in der Gastronomie: Ich integriere Hardware, richte Netzwerke ein und schule Kunden direkt vor Ort.</p></article>
-                </div>
+        <!-- 04 — Stationen -->
+        <section class="stations" id="stationen">
+            <div class="stations-head">
+                <p class="label"><span>04</span> Stationen</p>
+                <figure class="stations-photo">
+                    <img src="assets/img/business-dither.png" alt="Ahmed Hasan im Anzug, Rasterdruck" width="600" height="764" loading="lazy">
+                </figure>
             </div>
-        </section>
-
-        <section id="ablauf" class="section-shell process-section">
-            <div class="section-intro reveal"><span class="section-number">05 / 05</span><p class="eyebrow">Ablauf</p></div>
-            <h2 class="display-title reveal">So arbeiten <em>wir zusammen.</em></h2>
-            <ol class="process-grid">
-                <li class="reveal"><span>01</span><h3>Erstgespräch</h3><p>Sie schildern Ihr Vorhaben, ich stelle die richtigen Fragen und schätze den Aufwand ehrlich ein.</p></li>
-                <li class="reveal reveal-delay"><span>02</span><h3>Konzept</h3><p>Technik, Umfang und Zeitplan werden klar festgelegt, ohne Fachchinesisch.</p></li>
-                <li class="reveal reveal-delay-2"><span>03</span><h3>Umsetzung</h3><p>Entwicklung, Einrichtung und Tests, mit regelmäßigen Zwischenständen.</p></li>
-                <li class="reveal reveal-delay-3"><span>04</span><h3>Betrieb</h3><p>Sicheres Hosting, Wartung und Ansprechbarkeit, auch nach dem Start.</p></li>
+            <ol class="stations-list">
+                <li class="station"><span class="station-no">S—01</span><h3>Agenturleitung <em>Vopelo</em></h3><p>Projektmanagement, Angebote und direkte Kundenbetreuung. Ein Kapitel, das erfolgreich abgeschlossen ist.</p></li>
+                <li class="station"><span class="station-no">S—02</span><h3>Influencer-Management</h3><p>Organischer Reichweitenaufbau für Künstler und Sänger auf TikTok und Instagram.</p></li>
+                <li class="station"><span class="station-no">S—03</span><h3>Systemintegration Gastronomie</h3><p>40 Kassensysteme mit Hardware, Netzwerk und Schulung vor Ort.</p></li>
+                <li class="station station-now"><span class="station-no">Heute</span><h3>Entwicklung &amp; Infrastruktur</h3><p>Webanwendungen, Server-Infrastruktur, sicheres Hosting und Sicherheitsanalysen.</p></li>
             </ol>
         </section>
 
-        <section id="kontakt" class="contact-section">
-            <div class="section-shell contact-inner reveal">
-                <img src="assets/img/avatar.webp" alt="" class="closing-mark" width="72" height="72" loading="lazy">
-                <p class="eyebrow">Bereit für den nächsten Schritt?</p>
-                <h2>Lassen Sie uns etwas <em>Starkes</em> bauen.</h2>
-                <p class="contact-text">Ob neue Webanwendung, sicherer Server oder ein zweiter Blick auf Ihre bestehende Website: Schreiben Sie mir kurz, worum es geht.</p>
-                <div class="contact-actions">
-                    <a href="mailto:ahmedhasan@mail.de?subject=Projektanfrage" class="button button-primary">E-Mail schreiben <svg class="icon"><use href="#i-mail"/></svg></a>
-                    <a href="mailto:ahmedhasan@mail.de" class="contact-mail">ahmedhasan@mail.de</a>
-                </div>
-                <p class="contact-meta"><svg class="icon"><use href="#i-location"/></svg> Gummersbach · Oberbergischer Kreis</p>
+        <!-- 05 — Ablauf -->
+        <section class="process" aria-labelledby="process-title">
+            <p class="label"><span>05</span> Ablauf</p>
+            <h2 class="section-title" id="process-title">So entsteht<br>ein System.</h2>
+            <ol class="process-list">
+                <li><span>A</span><h3>Gespräch</h3><p>Sie schildern Ihr Vorhaben. Ich stelle die richtigen Fragen und schätze den Aufwand ehrlich ein.</p></li>
+                <li><span>B</span><h3>Konzept</h3><p>Technik, Umfang und Zeitplan werden klar festgelegt, ohne Fachchinesisch.</p></li>
+                <li><span>C</span><h3>Umsetzung</h3><p>Entwicklung, Einrichtung und Tests, mit regelmäßigen Zwischenständen.</p></li>
+                <li><span>D</span><h3>Betrieb</h3><p>Sicheres Hosting, Wartung und ein fester Ansprechpartner, auch nach dem Start.</p></li>
+            </ol>
+        </section>
+
+        <!-- Kontakt -->
+        <section class="contact" id="kontakt">
+            <p class="label label-light"><span>06</span> Kontakt</p>
+            <h2 class="contact-title"><span class="contact-line">Bereit für</span><span class="contact-line">das nächste</span><span class="contact-line signal">System?</span></h2>
+            <div class="contact-grid">
+                <p>Ob neue Webanwendung, sicherer Server oder ein zweiter Blick auf Ihre bestehende Website: Schreiben Sie mir kurz, worum es geht.</p>
+                <a class="contact-mail" href="mailto:ahmedhasan@mail.de?subject=Projektanfrage">
+                    <span class="label-sm">E-Mail</span>
+                    <span class="contact-mail-addr">ahmedhasan@mail.de</span>
+                    <span class="contact-mail-arrow" aria-hidden="true">↗</span>
+                </a>
             </div>
         </section>
     </main>
 
-    <footer class="site-footer">
-        <div class="section-shell footer-top">
-            <a class="brand" href="#top"><img src="assets/img/avatar.webp" alt="" class="brand-mark" width="36" height="36" loading="lazy"><span>Ahmed Hasan<span class="brand-dot">.</span></span></a>
-            <p>Sauberer Code &amp; sichere Systeme.</p>
-            <a href="mailto:ahmedhasan@mail.de">ahmedhasan@mail.de <svg class="icon"><use href="#i-arrow-up-right"/></svg></a>
-        </div>
-        <div class="section-shell footer-bottom">
-            <span>© <span id="year">2026</span> Ahmed Hasan</span>
-            <div><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></div>
-            <span>Gummersbach, Deutschland</span>
+    <footer class="footer">
+        <p class="footer-big" aria-hidden="true">Ahmed Hasan</p>
+        <div class="footer-row">
+            <span>© <span id="year">2026</span> Ahmed Hasan · Gummersbach</span>
+            <nav aria-label="Rechtliches"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav>
+            <a href="#top" class="to-top">Nach oben ↑</a>
         </div>
     </footer>
+
+    <script src="assets/vendor/lenis.min.js" defer></script>
+    <script src="assets/vendor/gsap.min.js" defer></script>
+    <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
     <script src="script.js" defer></script>
 </body>
 </html>
