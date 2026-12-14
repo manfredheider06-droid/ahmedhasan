@@ -1,0 +1,4 @@
+# Alte Adressen auf die neuen Seiten umleiten
+/Impressum.html /impressum.html 301
+/Impressum%20.html /impressum.html 301
+/Datenschutz.html /datenschutz.html 301

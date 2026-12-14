@@ -1,0 +1,7 @@
+# Nicht öffentlich ausliefern
+.git
+.gitignore
+.assetsignore
+wrangler.jsonc
+.wrangler
+README.md
