@@ -186,7 +186,10 @@
             input.focus();
             if (window.siteLenis) window.siteLenis.stop();
         };
-        const close = () => { if (palette.open) palette.close(); };
+        const close = () => {
+            if (palette.open) palette.close();
+            if (window.siteLenis) window.siteLenis.start();
+        };
         palette.addEventListener('close', () => { if (window.siteLenis) window.siteLenis.start(); });
         palette.addEventListener('click', (e) => { if (e.target === palette) close(); });
 

@@ -130,6 +130,7 @@ h1, h2, h3 { overflow-wrap: break-word; min-width: 0; }
 .palette-input::placeholder { color: var(--grey); }
 .palette-list { max-height: min(46vh, 380px); overflow-y: auto; padding: 6px; overscroll-behavior: contain; }
 .palette-item { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 12px 14px; font-size: 16px; font-weight: 500; cursor: pointer; }
+.palette-item[hidden] { display: none; }
 .palette-item small { color: var(--grey); font: 400 13px var(--mono); text-align: right; }
 .palette-item[aria-selected="true"] { background: var(--ink); color: var(--paper); }
 .palette-item[aria-selected="true"] small { color: var(--grey-light); }
